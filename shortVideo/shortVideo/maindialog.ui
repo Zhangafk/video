@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainDialog</class>
+ <widget class="QDialog" name="MainDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>780</width>
+    <height>541</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainDialog</string>
+  </property>
+  <widget class="QPushButton" name="pb_login">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>90</y>
+     <width>91</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>登录/注册</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lb_name">
+   <property name="geometry">
+    <rect>
+     <x>310</x>
+     <y>20</y>
+     <width>201</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>25</pointsize>
+    </font>
+   </property>
+   <property name="text">
+    <string>未登录</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pb_upload">
+   <property name="geometry">
+    <rect>
+     <x>160</x>
+     <y>90</y>
+     <width>91</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>上传视频</string>
+   </property>
+  </widget>
+  <widget class="QWidget" name="videoPage" native="true">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>140</y>
+     <width>750</width>
+     <height>381</height>
+    </rect>
+   </property>
+   <widget class="QMyMovieLabel" name="pb_play1" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play2" native="true">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>0</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play4" native="true">
+    <property name="geometry">
+     <rect>
+      <x>450</x>
+      <y>0</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play3" native="true">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>0</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play5" native="true">
+    <property name="geometry">
+     <rect>
+      <x>600</x>
+      <y>0</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play8" native="true">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>130</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play7" native="true">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>130</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play10" native="true">
+    <property name="geometry">
+     <rect>
+      <x>600</x>
+      <y>130</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play6" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>130</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play9" native="true">
+    <property name="geometry">
+     <rect>
+      <x>450</x>
+      <y>130</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play14" native="true">
+    <property name="geometry">
+     <rect>
+      <x>450</x>
+      <y>260</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play11" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>260</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play13" native="true">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>260</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play15" native="true">
+    <property name="geometry">
+     <rect>
+      <x>600</x>
+      <y>260</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QMyMovieLabel" name="pb_play12" native="true">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>260</y>
+      <width>150</width>
+      <height>120</height>
+     </rect>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QPushButton" name="pb_video">
+   <property name="geometry">
+    <rect>
+     <x>290</x>
+     <y>90</y>
+     <width>101</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>推荐影视</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pb_player">
+   <property name="geometry">
+    <rect>
+     <x>430</x>
+     <y>90</y>
+     <width>101</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>播放器</string>
+   </property>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>QMyMovieLabel</class>
+   <extends>QWidget</extends>
+   <header location="global">qmymovielabel.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>
